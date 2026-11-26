@@ -1,0 +1,18 @@
+class Solution {
+    public boolean canAliceWin(int n) {
+        int steps = 0;
+        int score = 10;
+
+        while(n>=score){
+            n-=score;
+            score--;
+            steps++;
+        }
+
+       if(steps%2==0){
+        return false;
+       }
+
+       return true;
+    }
+}
