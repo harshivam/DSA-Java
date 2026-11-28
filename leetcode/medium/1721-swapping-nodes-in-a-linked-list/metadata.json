@@ -1,0 +1,23 @@
+{
+  "title": "Swapping Nodes in a Linked List",
+  "titleSlug": "swapping-nodes-in-a-linked-list",
+  "frontendQuestionId": "1721",
+  "leetcodeUrl": "https://leetcode.com/problems/swapping-nodes-in-a-linked-list/",
+  "difficulty": "Medium",
+  "topics": [
+    "Linked List",
+    "Two Pointers"
+  ],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2026-11-28T19:38:22.967Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "PENDING_SELF_REPORT",
+  "helpLabel": "Pending self report",
+  "focusSeconds": null,
+  "syncedAt": "2026-11-28T19:38:24.745Z"
+}

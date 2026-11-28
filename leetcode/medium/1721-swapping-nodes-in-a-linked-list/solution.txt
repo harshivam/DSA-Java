@@ -1,0 +1,43 @@
+d list.
+ * public class ListNode {
+ *     int val;
+ *     ListNode next;
+ *     ListNode() {}
+ *     ListNode(int val) { this.val = val; }
+ *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }
+ * }
+ */
+class Solution {
+    public ListNode swapNodes(ListNode head, int k) {
+
+        ListNode first = new ListNode(-1);
+        ListNode second = new ListNode(-1);
+        ListNode temp = head;
+        int n = 1;
+        int i = 1;
+
+        while(temp!=null){
+            if(i==k){
+                first = temp;
+            }
+            i++;
+           n++;
+           temp = temp.next;
+        }
+        temp = head;
+        i = 1;
+        while(temp!=null){
+            if(i==n-k){
+                second = temp;
+            }
+            i++;
+            temp = temp.next;
+        }
+
+        int tempval = first.val;
+        first.val = second.val;
+        second.val = tempval;
+
+    return head;    
+    }
+}
