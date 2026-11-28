@@ -1,0 +1,23 @@
+de smallerList = new ListNode(-1);
+        ListNode largerList = new ListNode(-1);
+        ListNode largeHead = largerList;
+        ListNode smallHead = smallerList;
+
+        ListNode temp = head;
+
+        while(temp!=null){
+            if(temp.val<x){
+                smallerList.next = temp;
+                smallerList = smallerList.next;
+            }else{
+                largerList.next = temp;
+                largerList = largerList.next;
+            }
+            temp = temp.next;
+        }
+
+        smallerList.next = largeHead.next;
+        largerList.next = null;
+     return smallHead.next;   
+    }
+}
