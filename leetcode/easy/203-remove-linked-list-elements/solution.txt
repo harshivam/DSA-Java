@@ -1,0 +1,30 @@
+/**
+ * Definition for singly-linked list.
+ * public class ListNode {
+ *     int val;
+ *     ListNode next;
+ *     ListNode() {}
+ *     ListNode(int val) { this.val = val; }
+ *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }
+ * }
+ */
+class Solution {
+    public ListNode removeElements(ListNode head, int val) {
+        ListNode temp = new ListNode(-1);
+        ListNode dummyHead = temp;
+        temp.next = head;
+        while(temp!=null){
+            ListNode link;
+            if(temp.next!=null && temp.next.val==val){
+                 link = temp;
+            while(temp.next!=null && temp.next.val==val){
+               
+                temp = temp.next;
+            }
+            link.next = temp.next;
+            }
+            temp = temp.next;
+        }
+    return dummyHead.next;    
+    }
+}
