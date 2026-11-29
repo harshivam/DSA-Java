@@ -1,0 +1,25 @@
+{
+  "title": "Reveal Cards In Increasing Order",
+  "titleSlug": "reveal-cards-in-increasing-order",
+  "frontendQuestionId": "950",
+  "leetcodeUrl": "https://leetcode.com/problems/reveal-cards-in-increasing-order/",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Queue",
+    "Sorting",
+    "Simulation"
+  ],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2026-11-29T16:52:29.408Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "PENDING_SELF_REPORT",
+  "helpLabel": "Pending self report",
+  "focusSeconds": null,
+  "syncedAt": "2026-11-29T16:52:31.535Z"
+}
