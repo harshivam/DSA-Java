@@ -1,0 +1,25 @@
+     int n = nums1.length;
+        int m = nums2.length;
+        PriorityQueue<int[]> minHeap = new PriorityQueue<>((a,b)->(a[0] - b[0]));
+        HashSet<Pair<Integer,Integer>> set = new HashSet<>();
+       List<List<Integer>> ans = new ArrayList<>();
+
+        minHeap.offer(new int[]{nums1[0]+nums2[0],0,0});
+        set.add(new Pair<Integer,Integer>(0,0));
+
+        while(k-- > 0 && !minHeap.isEmpty()){
+            int[] top = minHeap.poll();
+            int i = top[1];
+            int j = top[2];
+
+            ans.add(List.of(nums1[i],nums2[j]));
+
+            if(i+1 < n && !set.contains(new Pair<Integer,Integer>(i+1,j))){
+                minHeap.add(new int[]{nums1[i+1] + nums2[j],i+1,j});
+                set.add(new Pair<Integer,Integer>(i+1,j));
+            }
+            if(j+1 < m && !set.contains(new Pair<Integer,Integer>(i,j+1))){
+                minHeap.add(new int[]{nums1[i] + nums2[j+1],i,j+1});
+                set.add(new Pair<Integer,Integer>(i,j+1));
+            }
+        }
