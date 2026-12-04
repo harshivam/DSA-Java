@@ -1,0 +1,11 @@
+class Solution {
+    public int firstMatchingIndex(String s) {
+        return isMatching(0,s.length()-1,s);
+        
+    }
+    static int isMatching(int start, int end,String s){
+        if(start>end) return -1;
+        if(s.charAt(start)==s.charAt(end)) return start;
+        return isMatching(start+1,end-1,s);
+    }
+}
