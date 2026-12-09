@@ -1,0 +1,25 @@
+/**
+ * Definition for singly-linked list.
+ * public class ListNode {
+ *     int val;
+ *     ListNode next;
+ *     ListNode() {}
+ *     ListNode(int val) { this.val = val; }
+ *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }
+ * }
+ */
+
+
+ //my faith that reverse(head) will call reverse(head.next) after calling whatever node it doesreturn i will return it , and for the current head i will point it to null and head.next.next should point to head
+
+
+class Solution {
+    public ListNode reverseList(ListNode head) {
+        if(head==null || head.next==null) return head;
+        ListNode reverseHead = reverseList(head.next);
+        head.next.next = head;
+        head.next = null;
+        return reverseHead;
+        
+    }
+}
