@@ -1,0 +1,28 @@
+{
+  "title": "Count Primes",
+  "titleSlug": "count-primes",
+  "frontendQuestionId": "204",
+  "leetcodeUrl": "https://leetcode.com/problems/count-primes/",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Math",
+    "Enumeration",
+    "Number Theory",
+    "Primality Test",
+    "Sieve Theory",
+    "Prime Number Sieve"
+  ],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2026-12-14T18:26:25.011Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "PENDING_SELF_REPORT",
+  "helpLabel": "Pending self report",
+  "focusSeconds": null,
+  "syncedAt": "2026-12-14T18:26:26.895Z"
+}
