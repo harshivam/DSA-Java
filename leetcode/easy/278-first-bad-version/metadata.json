@@ -1,0 +1,23 @@
+{
+  "title": "First Bad Version",
+  "titleSlug": "first-bad-version",
+  "frontendQuestionId": "278",
+  "leetcodeUrl": "https://leetcode.com/problems/first-bad-version/",
+  "difficulty": "Easy",
+  "topics": [
+    "Binary Search",
+    "Interactive"
+  ],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2027-01-01T08:30:02.508Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "PENDING_SELF_REPORT",
+  "helpLabel": "Pending self report",
+  "focusSeconds": null,
+  "syncedAt": "2027-01-01T08:30:04.941Z"
+}
