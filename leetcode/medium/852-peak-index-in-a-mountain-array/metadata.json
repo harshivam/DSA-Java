@@ -1,0 +1,24 @@
+{
+  "title": "Peak Index in a Mountain Array",
+  "titleSlug": "peak-index-in-a-mountain-array",
+  "frontendQuestionId": "852",
+  "leetcodeUrl": "https://leetcode.com/problems/peak-index-in-a-mountain-array/",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Binary Search",
+    "Ternary Search"
+  ],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2027-01-01T08:59:50.777Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "PENDING_SELF_REPORT",
+  "helpLabel": "Pending self report",
+  "focusSeconds": null,
+  "syncedAt": "2027-01-01T08:59:54.216Z"
+}
